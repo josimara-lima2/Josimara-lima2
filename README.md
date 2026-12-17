@@ -12,7 +12,7 @@
 > 
 > Graduada em tecnologia da informação pela UFERSA.
 >
-> Cursando Engenharia de software (UFERSA)
+> Graduada em Engenharia de software (UFERSA)
 
 ## **Linguagens e Ferramentas:**
 
